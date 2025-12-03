@@ -1,0 +1,22 @@
+:root{
+  --accent:#2b7a78;
+  --muted:#666;
+  --card-bg:#fff;
+  --page-bg:#f4f6f8;
+  --max-width:960px;
+}
+*{box-sizing:border-box}
+body{font-family:Inter,Segoe UI,Roboto,system-ui,Arial,sans-serif;margin:0;background:var(--page-bg);color:#222}
+.nav{background:var(--accent);color:#fff;padding:12px 20px;display:flex;align-items:center;justify-content:space-between}
+.nav a{color:#fff;margin-left:12px;text-decoration:none}
+.site-title{margin:0;font-size:1.2rem}
+main{max-width:var(--max-width);margin:24px auto;padding:0 16px}
+.card{background:var(--card-bg);border-radius:8px;padding:18px;margin-bottom:18px;box-shadow:0 2px 6px rgba(0,0,0,0.06)}
+.resume-left{float:left;width:200px;margin-right:20px;text-align:center}
+.profile{width:160px;height:160px;border-radius:6px;border:1px solid #ddd}
+.resume-right{overflow:hidden}
+h2{margin-top:0}
+.map-wrapper{display:flex;justify-content:center}
+#weather-display{font-size:1rem}
+footer{text-align:center;padding:14px;color:var(--muted)}
+@media(max-width:700px){.resume-left{float:none;width:100%;margin:0 0 12px;text-align:center}.resume-right{clear:both}}

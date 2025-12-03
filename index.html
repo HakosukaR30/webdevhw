@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>My Personal Site</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="nav">
+    <h1 class="site-title">Your Name</h1>
+    <nav>
+      <a href="#resume">Resume</a>
+      <a href="#map">Map</a>
+      <a href="#weather">Weather</a>
+    </nav>
+  </header>
+
+  <main>
+    <section id="resume" class="card">
+      <div class="resume-left">
+        <img src="images/profile.jpg" alt="Profile photo" class="profile">
+        <p><a href="documents/resume.pdf" download>Download my resume (PDF)</a></p>
+      </div>
+      <div class="resume-right">
+        <h2>Full Name</h2>
+        <p><strong>Email:</strong> your.email@example.com</p>
+
+        <h3>Work Experience</h3>
+        <ul>
+          <li>
+            <strong>Owner</strong> — Moe's Mobile Brake Repair (2020–Present)
+            <p>MIS student at San José State University and owner of a mobile auto repair business. I combine hands-on automotive experience with strong problem-solving and customer service skills. I’m dependable, detail-oriented, and focused on working efficiently while delivering high-quality results./p>
+          </li>
+          <li>
+            <strong>Doordasher</strong> — Doordash (2020-2021)
+            <p>Deliver food.</p>
+          </li>
+        </ul>
+
+        <h3>Education</h3>
+        <p>Bachelors — SJSU, 2026</p>
+
+        <h3>Skills</h3>
+        <p>	•	Brake service & diagnostics
+	•	Customer service & communication
+	•	Scheduling & time management
+	•	Sales/estimates & invoicing
+	•	Inventory/parts coordination
+	•	Problem-solving & troubleshooting
+	•	Teamwork & leadership
+	•	Basic bookkeeping (QuickBooks)</p>
+      </div>
+    </section>
+
+    <section id="map" class="card">
+      <h2>San Jose State University (SJSU)</h2>
+      <div class="map-wrapper">
+        <iframe
+          src="https://www.google.com/maps?q=San+Jose+State+University&output=embed"
+          width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+      </div>
+    </section>
+
+    <section id="weather" class="card">
+      <h2>Current Weather</h2>
+      <div id="weather-display">Loading weather...</div>
+    </section>
+  </main>
+
+  <footer>
+    <p>Built for Assignment 10 — Personal Site</p>
+  </footer>
+
+  <script src="weather.js"></script>
+</body>
+</html>
